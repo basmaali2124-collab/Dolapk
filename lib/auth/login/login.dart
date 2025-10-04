@@ -1,6 +1,7 @@
 import 'package:dolapk/auth/login/forget_pass.dart';
 import 'package:dolapk/functions/navigation.dart';
 import 'package:dolapk/home/home_page.dart';
+import 'package:dolapk/main_page.dart';
 import 'package:dolapk/widgets/custom_text_form_field.dart';
 import 'package:flutter/material.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
@@ -108,7 +109,7 @@ class _LoginWidgetState extends State<LoginWidget> {
             ),
           ),
           onPressed: () {
-            if(widget.formKey.currentState!.validate()){NavigateTo(context, HomePage());}
+            if(widget.formKey.currentState!.validate()){NavigateTo(context, MainPage());}
            
           },
           child: Center(child: Text("Login")),

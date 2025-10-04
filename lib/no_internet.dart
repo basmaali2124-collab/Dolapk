@@ -1,4 +1,3 @@
-import 'package:dolapk/constants/screen_dimensions.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 

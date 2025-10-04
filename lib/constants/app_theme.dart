@@ -33,6 +33,11 @@ ThemeData appTheme() {
         fontSize: 24,
         fontWeight: FontWeight.w600,
       ),
+       headlineSmall: TextStyle(
+        color: Color.fromRGBO(184, 134, 11, 1),
+        fontSize: 16,
+        fontWeight: FontWeight.w500,
+      ),
       titleLarge: TextStyle(
         color: Color(0xFF373737),
         fontSize: 20,

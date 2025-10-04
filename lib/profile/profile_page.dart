@@ -5,11 +5,13 @@ import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 class ProfilePage extends StatefulWidget {
   const ProfilePage({super.key});
 
+  @override
   State<ProfilePage> createState() => _ProflePageState();
 }
 
 class _ProflePageState extends State<ProfilePage> {
   bool isOn=false;
+  @override
   Widget build(BuildContext context) {
     return Scaffold(
       body: Padding(
@@ -20,7 +22,7 @@ class _ProflePageState extends State<ProfilePage> {
             SizedBox(height: 15,),
             
             Row(children: [
-               Container(width: 89,height: 89,child: ClipOval(child: Image.asset('assets/image3.png',))),
+               SizedBox(width: 89,height: 89,child: ClipOval(child: Image.asset('assets/image3.png',))),
               Padding(
                 padding: const EdgeInsets.all(8.0),
                 child: Column(mainAxisAlignment: MainAxisAlignment.start,

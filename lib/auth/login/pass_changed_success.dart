@@ -1,6 +1,5 @@
 import 'dart:async';
 
-import 'package:dolapk/constants/screen_dimensions.dart';
 import 'package:dolapk/functions/navigation.dart';
 import 'package:dolapk/home/home_page.dart';
 import 'package:flutter/material.dart';

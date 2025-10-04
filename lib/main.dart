@@ -1,11 +1,10 @@
 
-import 'package:dolapk/auth/signUp/regester_success.dart';
+import 'package:dolapk/cart/cart_page.dart';
 import 'package:dolapk/constants/app_theme.dart';
 import 'package:dolapk/constants/screen_dimensions.dart';
-import 'package:dolapk/empty.dart';
-import 'package:dolapk/home/home_page.dart';
-import 'package:dolapk/no_internet.dart';
-import 'package:dolapk/profile/profile_page.dart';
+import 'package:dolapk/favourite/favourite_page.dart';
+import 'package:dolapk/landing_page.dart';
+import 'package:dolapk/main_page.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
@@ -28,11 +27,13 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       theme: appTheme(),
       debugShowCheckedModeBanner: false,
-      home:RegesterSuccess()
-      //NoInternet()
-      //Empty(),
-      //ProfilePage(),
-    // AuthPage(),
+      home:CartPage(),
+      //FavouritePage()
+      //LandingPage(),
+      //DetailsPage(),
+      //
+     // MainPage(),
+      
     );
   }
 

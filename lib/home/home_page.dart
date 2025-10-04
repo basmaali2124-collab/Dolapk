@@ -1,7 +1,7 @@
 import 'package:dolapk/home/category.dart';
 import 'package:dolapk/home/custom_appBar.dart';
 import 'package:dolapk/home/custom_offer_card.dart';
-import 'package:dolapk/home/product_card.dart';
+import 'package:dolapk/widgets/product_card.dart';
 import 'package:dolapk/home/product_model.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -26,7 +26,7 @@ class _HomePageState extends State<HomePage> {
       ),
     );
     return Scaffold(
-
+     
 
       body: ListView(
         children: [
@@ -38,7 +38,7 @@ class _HomePageState extends State<HomePage> {
             shrinkWrap: true,
             gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
               crossAxisCount: 2,
-              childAspectRatio: 0.7,
+             // childAspectRatio: 0.7,
             ),
             itemCount: 5,
             itemBuilder: (context, i) {

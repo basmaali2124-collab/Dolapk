@@ -36,11 +36,11 @@ dependencies:
   cupertino_icons: ^1.0.8
   font_awesome_flutter: ^10.9.1
   pinput: ^5.0.1
-  smart_auth: ^3.2.0
   drop_down_list: ^2.0.0
   shared_preferences: ^2.5.3
   flutter_svg: ^2.2.0
-  flutter_advanced_switch: ^3.1.0
+  flutter_rating: ^2.0.2
+  
 
 
 dev_dependencies:
@@ -73,6 +73,8 @@ flutter:
     - assets\Church_outfit_1.png
     - assets\Cream_Blue_Floral_Chiffon_Puff_Sleeve_Midi_Dress_1.png
     - assets\dress_1.png
+    - assets\Mask_group.png
+    - assets\review_image.png
     - assets\Modest_Fashion_3.png
     - assets\Modest_Fashion_4.png
     - assets\Modest_Fashion_5.png
@@ -80,11 +82,17 @@ flutter:
     - assets\Modest_Fashion_7.png
     - assets\skirt_2.png
     - assets\image3.png
+    - assets\icons\category-svgrepo-com_1_(1).svg
     - assets\icons\category_svgrepo_com_1.svg
     - assets\icons\empty.svg
     - assets\icons\no-wifi-svgrepo-com1.svg
     - assets\icons\filter-svgrepo-com1.svg
-    - assets\icons\task-complete-svgrepo-com1.svg
+    - assets\icons\Vector.svg
+    - assets\icons\coupon-svgrepo-com1.svg
+    - assets\icons\coupon-svgrepo-com2.svg
+   
+ 
+ 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
 

@@ -1,4 +1,4 @@
-import 'package:dolapk/home/custom_category_view.dart';
+import 'package:dolapk/widgets/custom_category_view.dart';
 import 'package:flutter/material.dart';
 
 class Category extends StatelessWidget {
@@ -30,7 +30,7 @@ class Category extends StatelessWidget {
             ],
           ),
           SizedBox(height: 8),
-          CusomCtegoryView(),
+         CustomCategoryView(pressedColor: Theme.of(context).primaryColor,unPressedColor: Theme.of(context).scaffoldBackgroundColor,),
           SizedBox(height: 12),
           Row(
             children: [

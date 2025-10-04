@@ -42,9 +42,9 @@ class _LandingPageState extends State<LandingPage> {
             begin: Alignment.centerLeft,
             end: Alignment.centerRight,
             colors: [
-              Colors.transparent, // اليسار شفاف
-              Colors.black,       // النص واضح
-              Colors.transparent, // اليمين شفاف
+              Colors.transparent, 
+              Colors.black,       
+              Colors.transparent,
             ],
             stops: [0.0, 0.2, 1.3],
           ).createShader(bounds);
